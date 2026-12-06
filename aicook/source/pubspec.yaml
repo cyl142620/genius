@@ -1,0 +1,22 @@
+name: cooking_copilot
+description: 灶台私教 Android 烹饪助手
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.11.0
+  flutter_tts: ^4.2.0
+  speech_to_text: ^7.0.0
+  shared_preferences: ^2.3.0
+  http: ^1.2.0
+  wakelock_plus: ^1.2.0
+  image: ^4.2.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/recipes.json
+dependency_overrides:
+  shared_preferences_android: 2.4.16
